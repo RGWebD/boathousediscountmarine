@@ -1,10 +1,20 @@
-(()=>{const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
+let lockY=null;(()=>{const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
 /* intro */
 const intro=$('#intro');if(intro){if(RM||sessionStorage.getItem('bdm-intro')){intro.remove()}else{sessionStorage.setItem('bdm-intro','1');const end=()=>{intro.classList.add('done');setTimeout(()=>intro.remove(),600)};setTimeout(end,1900);intro.addEventListener('click',end);addEventListener('keydown',end,{once:true})}}
 /* header + progress */
 const hdr=$('.hdr'),pg=$('.progress');const onS=()=>{const y=scrollY;hdr&&hdr.classList.toggle('scrolled',y>40);if(pg){const h=document.documentElement.scrollHeight-innerHeight;pg.style.transform=`scaleX(${h>0?y/h:0})`}};addEventListener('scroll',onS,{passive:true});onS();
-/* burger */
-const bg=$('.burger'),nav=$('.nav');if(bg){bg.addEventListener('click',()=>{const o=nav.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.textContent=o?'Close':'Menu'});$$('.nav a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');bg.setAttribute('aria-expanded',false);bg.textContent='Menu'}))}
+/* burger + dropdown groups */
+const bg=$('.burger'),nav=$('.nav');
+function setMenu(o){nav.classList.toggle('open',o);bg.setAttribute('aria-expanded',o);bg.textContent=o?'Close':'Menu';if(o&&lockY===null){lockY=scrollY;document.body.style.top=-lockY+'px'}
+document.documentElement.classList.toggle('navlock',o);document.body.classList.toggle('navlock',o);if(!o&&lockY!==null){const y=lockY;lockY=null;document.body.style.top='';scrollTo(0,y)}$('.hdr').classList.toggle('menuopen',o);if(!o)$$('.dd.open',nav).forEach(d=>{d.classList.remove('open');$('button',d).setAttribute('aria-expanded',false)})}
+if(bg){bg.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
+$$('.nav a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open'))setMenu(false)});
+matchMedia('(min-width:1101px)').addEventListener('change',e=>{if(e.matches)setMenu(false)})}
+const mob=matchMedia('(max-width:1100px)');
+$$('.dd>button').forEach(btn=>{const d=btn.parentElement;btn.addEventListener('click',e=>{if(!mob.matches){const o=!d.classList.contains('open');$$('.dd.open').forEach(x=>{x.classList.remove('open');$('button',x).setAttribute('aria-expanded',false)});d.classList.toggle('open',o);btn.setAttribute('aria-expanded',o);return}
+const o=d.classList.toggle('open');btn.setAttribute('aria-expanded',o)});});
+document.addEventListener('click',e=>{if(!mob.matches&&!e.target.closest('.dd'))$$('.dd.open').forEach(x=>{x.classList.remove('open');$('button',x).setAttribute('aria-expanded',false)})});
 /* reveals + gauges */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const el=e.target;el.classList.add('in');io.unobserve(el);if(el.classList.contains('gauge'))count(el)}}),{threshold:.15});
 $$('.rv').forEach(el=>{const sib=[...el.parentElement.children].filter(x=>x.classList.contains('rv'));el.style.transitionDelay=(sib.indexOf(el)%6)*90+'ms';io.observe(el)});$$('.gauge').forEach(g=>io.observe(g));const sweep=()=>$$('.rv:not(.in),.gauge:not(.in)').forEach(el=>{if(el.getBoundingClientRect().top<innerHeight*.95){el.classList.add('in');io.unobserve(el);if(el.classList.contains('gauge'))count(el)}});addEventListener('scroll',sweep,{passive:true});addEventListener('load',sweep);

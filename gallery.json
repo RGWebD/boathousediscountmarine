@@ -1,63 +1,33 @@
 [
  {
-  "src": "img/parts-bins-800.webp",
-  "full": "img/parts-bins-1600.webp",
-  "alt": "Wall of labeled small-parts drawers at the Boathouse parts counter",
-  "cat": "parts"
- },
- {
-  "src": "img/oem-parts-wall-800.webp",
-  "full": "img/oem-parts-wall-1600.webp",
-  "alt": "Shelves of boxed OEM outboard engine parts",
-  "cat": "parts"
- },
- {
-  "src": "img/pegboard-parts-800.webp",
-  "full": "img/pegboard-parts-1600.webp",
-  "alt": "Pegboard wall of boat hardware, fittings and maintenance parts",
-  "cat": "parts"
- },
- {
-  "src": "img/oil-shelves-800.webp",
-  "full": "img/oil-shelves-1600.webp",
-  "alt": "Long aisle of marine engine oil and lubricant jugs on store shelves",
+  "src": "img/melbourne-storefront-800.webp",
+  "full": "img/melbourne-storefront-1600.webp",
+  "alt": "The Boathouse Discount Marine storefront in Melbourne with its yellow sign",
   "cat": "store"
  },
  {
-  "src": "img/store-aisle-800.webp",
-  "full": "img/store-aisle-1600.webp",
-  "alt": "Bright store aisle stocked with boating supplies",
-  "cat": "store"
+  "src": "img/mercury-outboards-800.webp",
+  "full": "img/mercury-outboards-1600.webp",
+  "alt": "Row of Mercury outboard motors on red display stands inside the store",
+  "cat": "motors"
  },
  {
-  "src": "img/tackle-wall-800.webp",
-  "full": "img/tackle-wall-1600.webp",
-  "alt": "Store floor with tackle, accessories and a captain mannequin",
-  "cat": "store"
- },
- {
-  "src": "img/life-jackets-800.webp",
-  "full": "img/life-jackets-1600.webp",
-  "alt": "Racks of life jackets and safety vests in bright colors",
-  "cat": "gear"
- },
- {
-  "src": "img/fishing-rods-800.webp",
-  "full": "img/fishing-rods-1600.webp",
-  "alt": "Tall rack of fishing rods in the store",
-  "cat": "gear"
- },
- {
-  "src": "img/rod-rack-800.webp",
-  "full": "img/rod-rack-1600.webp",
-  "alt": "Fishing rods lined up in a wooden floor rack",
-  "cat": "gear"
- },
- {
-  "src": "img/honda-outboards-800.webp",
-  "full": "img/honda-outboards-1600.webp",
-  "alt": "New Honda portable outboard motors on display stands",
+  "src": "img/boat-on-trailer-800.webp",
+  "full": "img/boat-on-trailer-1600.webp",
+  "alt": "White center console boat with an outboard sitting on a boat trailer",
   "cat": "boats"
+ },
+ {
+  "src": "img/staff-cowling-800.webp",
+  "full": "img/staff-cowling-1600.webp",
+  "alt": "Boathouse crew member in a blue Boathouse shirt standing beside a black Mercury outboard",
+  "cat": "staff"
+ },
+ {
+  "src": "img/mercury-row-800.webp",
+  "full": "img/mercury-row-1600.webp",
+  "alt": "Long row of new Mercury outboard motors on red display stands",
+  "cat": "motors"
  },
  {
   "src": "img/jon-boats-800.webp",
@@ -66,9 +36,129 @@
   "cat": "boats"
  },
  {
+  "src": "img/lobster-catch-800.webp",
+  "full": "img/lobster-catch-1600.webp",
+  "alt": "Angler holding up a large spiny lobster on a boat",
+  "cat": "fishing"
+ },
+ {
+  "src": "img/window-storefront-800.webp",
+  "full": "img/window-storefront-1600.webp",
+  "alt": "Storefront windows with Boathouse Discount Marine lettering and boat silhouettes",
+  "cat": "store"
+ },
+ {
   "src": "img/alumacraft-delivery-800.webp",
   "full": "img/alumacraft-delivery-1600.webp",
   "alt": "Boathouse crew unloading a stack of new Alumacraft jon boats with a forklift",
   "cat": "boats"
+ },
+ {
+  "src": "img/mercury-25-800.webp",
+  "full": "img/mercury-25-1600.webp",
+  "alt": "Black Mercury 25 horsepower outboard on a stand inside the store, with American flags behind it",
+  "cat": "motors"
+ },
+ {
+  "src": "img/snapper-catch-800.webp",
+  "full": "img/snapper-catch-1600.webp",
+  "alt": "Angler holding a big red snapper offshore",
+  "cat": "fishing"
+ },
+ {
+  "src": "img/boat-on-water-800.webp",
+  "full": "img/boat-on-water-1600.webp",
+  "alt": "White center console boat anchored in clear turquoise water",
+  "cat": "boats"
+ },
+ {
+  "src": "img/crew-lunch-800.webp",
+  "full": "img/crew-lunch-1600.webp",
+  "alt": "Boathouse crew gathered around a table for lunch",
+  "cat": "staff"
+ },
+ {
+  "src": "img/honda-outboards-800.webp",
+  "full": "img/honda-outboards-1600.webp",
+  "alt": "New Honda portable outboard motors on display stands",
+  "cat": "motors"
+ },
+ {
+  "src": "img/window-mural-800.webp",
+  "full": "img/window-mural-1600.webp",
+  "alt": "Painted window mural of kids tubing and a boat on the storefront windows",
+  "cat": "store"
+ },
+ {
+  "src": "img/sunset-boat-800.webp",
+  "full": "img/sunset-boat-1600.webp",
+  "alt": "Bow of a fishing boat with rods, heading out under an orange sunset",
+  "cat": "boats"
+ },
+ {
+  "src": "img/staff-cake-800.webp",
+  "full": "img/staff-cake-1600.webp",
+  "alt": "Boathouse crew member at the counter with a celebration cake",
+  "cat": "staff"
+ },
+ {
+  "src": "img/cobia-catch-800.webp",
+  "full": "img/cobia-catch-1600.webp",
+  "alt": "Angler holding a large cobia on the boat",
+  "cat": "fishing"
+ },
+ {
+  "src": "img/rope-reels-800.webp",
+  "full": "img/rope-reels-1600.webp",
+  "alt": "Racks of anchor line and rope on wooden reels",
+  "cat": "gear"
+ },
+ {
+  "src": "img/boat-lights-blue-800.webp",
+  "full": "img/boat-lights-blue-1600.webp",
+  "alt": "Boat stern lit with blue underwater LED lights at night",
+  "cat": "boats"
+ },
+ {
+  "src": "img/catch-lineup-800.webp",
+  "full": "img/catch-lineup-1600.webp",
+  "alt": "Two anglers kneeling behind a lineup of snapper and other fish on a driveway",
+  "cat": "fishing"
+ },
+ {
+  "src": "img/life-jackets-800.webp",
+  "full": "img/life-jackets-1600.webp",
+  "alt": "Racks of life jackets and safety vests in bright colors",
+  "cat": "gear"
+ },
+ {
+  "src": "img/night-fishing-800.webp",
+  "full": "img/night-fishing-1600.webp",
+  "alt": "Two anglers fishing from a boat at night",
+  "cat": "fishing"
+ },
+ {
+  "src": "img/anchor-display-800.webp",
+  "full": "img/anchor-display-1600.webp",
+  "alt": "Galvanized boat anchors lined up on store shelves",
+  "cat": "gear"
+ },
+ {
+  "src": "img/boat-lights-night-800.webp",
+  "full": "img/boat-lights-night-1600.webp",
+  "alt": "Boat deck and hull glowing with blue lights at night",
+  "cat": "boats"
+ },
+ {
+  "src": "img/parts-bins-800.webp",
+  "full": "img/parts-bins-1600.webp",
+  "alt": "Wall of labeled small-parts drawers at the Boathouse parts counter",
+  "cat": "parts"
+ },
+ {
+  "src": "img/fishing-rods-800.webp",
+  "full": "img/fishing-rods-1600.webp",
+  "alt": "Tall rack of fishing rods in the store",
+  "cat": "gear"
  }
 ]
