@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /boathousediscountmarine/admin/
+Disallow: /admin/
+Sitemap: https://rgwebd.github.io/boathousediscountmarine/sitemap.xml

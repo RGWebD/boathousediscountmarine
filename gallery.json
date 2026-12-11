@@ -1,0 +1,74 @@
+[
+ {
+  "src": "img/parts-bins-800.webp",
+  "full": "img/parts-bins-1600.webp",
+  "alt": "Wall of labeled small-parts drawers at the Boathouse parts counter",
+  "cat": "parts"
+ },
+ {
+  "src": "img/oem-parts-wall-800.webp",
+  "full": "img/oem-parts-wall-1600.webp",
+  "alt": "Shelves of boxed OEM outboard engine parts",
+  "cat": "parts"
+ },
+ {
+  "src": "img/pegboard-parts-800.webp",
+  "full": "img/pegboard-parts-1600.webp",
+  "alt": "Pegboard wall of boat hardware, fittings and maintenance parts",
+  "cat": "parts"
+ },
+ {
+  "src": "img/oil-shelves-800.webp",
+  "full": "img/oil-shelves-1600.webp",
+  "alt": "Long aisle of marine engine oil and lubricant jugs on store shelves",
+  "cat": "store"
+ },
+ {
+  "src": "img/store-aisle-800.webp",
+  "full": "img/store-aisle-1600.webp",
+  "alt": "Bright store aisle stocked with boating supplies",
+  "cat": "store"
+ },
+ {
+  "src": "img/tackle-wall-800.webp",
+  "full": "img/tackle-wall-1600.webp",
+  "alt": "Store floor with tackle, accessories and a captain mannequin",
+  "cat": "store"
+ },
+ {
+  "src": "img/life-jackets-800.webp",
+  "full": "img/life-jackets-1600.webp",
+  "alt": "Racks of life jackets and safety vests in bright colors",
+  "cat": "gear"
+ },
+ {
+  "src": "img/fishing-rods-800.webp",
+  "full": "img/fishing-rods-1600.webp",
+  "alt": "Tall rack of fishing rods in the store",
+  "cat": "gear"
+ },
+ {
+  "src": "img/rod-rack-800.webp",
+  "full": "img/rod-rack-1600.webp",
+  "alt": "Fishing rods lined up in a wooden floor rack",
+  "cat": "gear"
+ },
+ {
+  "src": "img/honda-outboards-800.webp",
+  "full": "img/honda-outboards-1600.webp",
+  "alt": "New Honda portable outboard motors on display stands",
+  "cat": "boats"
+ },
+ {
+  "src": "img/jon-boats-800.webp",
+  "full": "img/jon-boats-1600.webp",
+  "alt": "Row of new aluminum jon boats in the lot",
+  "cat": "boats"
+ },
+ {
+  "src": "img/alumacraft-delivery-800.webp",
+  "full": "img/alumacraft-delivery-1600.webp",
+  "alt": "Boathouse crew unloading a stack of new Alumacraft jon boats with a forklift",
+  "cat": "boats"
+ }
+]
