@@ -143,7 +143,7 @@ table{border-collapse:collapse;width:100%;margin-top:20px;font-size:1.08rem}th{t
 .fgrid{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:36px;padding-top:20px}
 .fgrid img{width:190px;margin-bottom:16px}.fgrid h2{font:400 1.12rem/1.2 var(--sign);color:var(--sun);margin-bottom:10px}
 .fgrid a{display:inline-block;padding:5px 0;overflow-wrap:anywhere}
-.credit{position:absolute;right:max(var(--gut),6vw);bottom:calc(100% - 4px);width:clamp(178px,17vw,262px);z-index:1;text-decoration:none;transform-origin:50% 90%}
+.credit{position:absolute;right:max(var(--gut),6vw);bottom:calc(100% + 8px);width:clamp(178px,17vw,262px);z-index:1;text-decoration:none;transform-origin:50% 90%}
 .credit svg{display:block;width:100%;overflow:visible}
 .wave.front{z-index:2;bottom:calc(100% - 20px);height:clamp(42px,3.6vw,56px)}
 .credit:hover .hullc{fill:#fff}
